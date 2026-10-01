@@ -23,8 +23,8 @@ Power Mission_Maker_Attacks.Fiery_Melee.Scorch
 	Arc                  0
 	// Additional Power Factors
 	StrengthsDisallowed  kRange
-	VisualFX             "menu\Powers\AnimFX\Player_FireMelee_Scorch.PFX."
-	include              menu\Powers\AnimFX\Player_FireMelee_Scorch.PFX.
+	VisualFX             "menu\Powers\AnimFX\Player_FireMelee_Scorch.PFX"
+	include              menu\Powers\AnimFX\Player_FireMelee_Scorch.PFX
 	DisplayShortHelp     "P3976048092"
 	DisplayHelp          "P1914384148"
 	IconName             "FieryFray_TargetedLightMelee.tga"
